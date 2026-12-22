@@ -1,0 +1,15 @@
+{
+  "name": "Подготовка к ЦТ и ЦЭ",
+  "short_name": "ЦТ / ЦЭ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#09051a",
+  "theme_color": "#b36bff",
+  "icons": [
+    {
+      "src": "icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
